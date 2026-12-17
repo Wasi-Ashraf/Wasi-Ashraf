@@ -26,7 +26,7 @@ Building modern, responsive and user-friendly web applications.
 
 I am an aspiring Full Stack Web Developer from Pakistan, passionate about building modern and responsive web applications.
 
-- Currently working on **EstateX - Real Estate & Rental Platform**
+- Currently working on **EstateX - Real Estate & Rental Platform & personal protfolio**
 - Learning and working with the **MERN Stack**
 - Interested in Software Development and UI/UX Design
 - Exploring modern web technologies and development tools
