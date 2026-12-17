@@ -94,7 +94,7 @@ A C++ based digital wallet simulation project demonstrating basic payment operat
 
 A personal portfolio website to showcase my skills, projects and development journey.
 
-**Technologies:** HTML, CSS, JavaScript
+**Technologies:** HTML, CSS, JavaScript, Gsap
 
 ---
 
